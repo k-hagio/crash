@@ -2298,6 +2298,7 @@ struct offset_table {                    /* stash of commonly-used offsets */
 	long page_compound_info;
 	long kmem_cache_per_node;
 	long kmem_cache_per_node_ptrs_node;
+	long net_neigh_tables;
 };
 
 struct size_table {         /* stash of commonly-used sizes */

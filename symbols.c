@@ -11204,6 +11204,7 @@ dump_offset_table(char *spec, ulong makestruct)
 		OFFSET(neigh_table_nht_ptr));
         fprintf(fp, "           neigh_table_key_len: %ld\n",
 		OFFSET(neigh_table_key_len));
+        fprintf(fp, "              net_neigh_tables: %ld\n", OFFSET(net_neigh_tables));
 
         fprintf(fp, "            in_device_ifa_list: %ld\n",
 		OFFSET(in_device_ifa_list));
